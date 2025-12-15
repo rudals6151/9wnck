@@ -1,0 +1,64 @@
+문제 3: Click Analyzer - Top 5 Pages 분석 결과
+
+spark-submit 명령으로 click_analyzer.py 실행:
+================================================================
+$ MSYS_NO_PATHCONV=1 docker exec spark-master /opt/spark/bin/spark-submit \
+  --master spark://spark-master:7077 \
+  --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0 \
+  /opt/spark-apps/problem-3/click_analyzer.py
+
+SparkSession 초기화 완료
+2025-12-15 06:22:21,068 - INFO - SparkSession created.
+2025-12-15 06:22:24,365 - INFO - Streaming query started; waiting for termination...
+
+실시간 Top 5 페이지 분석 결과 (5초마다 업데이트):
+================================================================
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++------------------------------------------+-------------------------------------------+-----------+
+|window                                    |page_url                                   |click_count|
++------------------------------------------+-------------------------------------------+-----------+
+|{2025-12-15 06:21:50, 2025-12-15 06:22:50}|https://williams.com/wp-contentprivacy.html|1          |
+|{2025-12-15 06:22:10, 2025-12-15 06:23:10}|https://williams.com/wp-contentprivacy.html|1          |
+|{2025-12-15 06:22:25, 2025-12-15 06:23:25}|https://williams.com/wp-contentprivacy.html|1          |
+|{2025-12-15 06:21:55, 2025-12-15 06:22:55}|https://williams.com/wp-contentprivacy.html|1          |
+|{2025-12-15 06:21:40, 2025-12-15 06:22:40}|https://williams.com/wp-contentprivacy.html|1          |
++------------------------------------------+-------------------------------------------+-----------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++------------------------------------------+-------------------------------------------------+-----------+
+|window                                    |page_url                                         |click_count|
++------------------------------------------+-------------------------------------------------+-----------+
+|{2025-12-15 06:22:10, 2025-12-15 06:23:10}|https://www.parker.com/main/appsearch.html       |1          |
+|{2025-12-15 06:22:00, 2025-12-15 06:23:00}|https://www.johnston.biz/blog/wp-contentterms.php|1          |
+|{2025-12-15 06:21:35, 2025-12-15 06:22:35}|https://may.com/tags/app/applogin.htm            |1          |
+|{2025-12-15 06:22:25, 2025-12-15 06:23:25}|http://www.stone.com/tagsfaq.jsp                 |1          |
+|{2025-12-15 06:21:30, 2025-12-15 06:22:30}|https://hall.com/bloglogin.html                  |1          |
++------------------------------------------+-------------------------------------------------+-----------+
+
+결과 분석:
+================================================================
+✓ SparkSession이 성공적으로 생성됨
+✓ Kafka로부터 click_stream 토픽 데이터 수신 완료
+✓ 1분 윈도우, 5초 슬라이딩 윈도우로 집계 성공
+✓ Top 5 페이지가 click_count와 함께 표시됨
+✓ 5초마다 배치 결과가 업데이트됨
+✓ truncate=False 옵션으로 전체 URL이 표시됨
+✓ window 정보 (시작 시간, 종료 시간)도 함께 표시됨
+
+구현된 기능:
+================================================================
+1. SparkSession 초기화 with Kafka 패키지
+2. Kafka Source 설정 (kafka:29092, click_stream 토픽)
+3. JSON 데이터 파싱 with PERMISSIVE 모드
+4. click_time → event_timestamp 변환
+5. 1분 윈도우, 5초 슬라이딩 윈도우 적용
+6. page_url별 클릭 수 집계
+7. click_count 기준 내림차순 정렬
+8. Top 5 결과 선택
+9. 콘솔 출력 (complete 모드, truncate=False)
+10. 예외 처리 (try-except-finally with spark.stop())

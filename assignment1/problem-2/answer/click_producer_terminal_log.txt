@@ -1,0 +1,264 @@
+2025-12-15 05:21:52,591 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:52,593 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:52,593 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:52,593 - WARNING - No node available during check_version; sleeping 0.03 secs
+2025-12-15 05:21:52,628 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:52,629 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:52,629 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:52,629 - WARNING - No node available during check_version; sleeping 0.10 secs
+2025-12-15 05:21:52,734 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:52,735 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:52,735 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:52,736 - WARNING - No node available during check_version; sleeping 0.18 secs
+2025-12-15 05:21:52,921 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:52,922 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:52,922 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:52,923 - WARNING - No node available during check_version; sleeping 0.34 secs
+2025-12-15 05:21:53,261 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:53,262 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:53,262 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:53,262 - WARNING - No node available during check_version; sleeping 0.91 secs
+2025-12-15 05:21:54,179 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:21:54,179 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Connect attempt returned error 111. Disconnecting.
+2025-12-15 05:21:54,179 - ERROR - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+2025-12-15 05:21:54,180 - WARNING - No node available during check_version; sleeping 0.41 secs
+2025-12-15 05:21:54,586 - ERROR - Failed to connect to Kafka brokers: NoBrokersAvailable
+2025-12-15 05:22:46,392 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:22:46,396 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <checking_api_versions_recv> [IPv4 ('172.18.0.3', 29092)]>: Broker version identified as 2.6
+2025-12-15 05:22:46,396 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connected> [IPv4 ('172.18.0.3', 29092)]>: Connection complete.
+Producer initialized. Sending messages to topic: click_stream
+2025-12-15 05:22:46,500 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:29092 <connecting> [IPv4 ('172.18.0.3', 29092)]>: connecting to kafka:29092 [('172.18.0.3', 29092) IPv4]
+2025-12-15 05:22:46,500 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:29092 <connected> [IPv4 ('172.18.0.3', 29092)]>: Connection complete.
+2025-12-15 05:22:46,500 - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:29092 <connected> [IPv4 ('172.18.0.3', 29092)]>: Closing connection. 
+2025-12-15 05:22:46,532 - WARNING - Topic click_stream is not available during auto-create initialization
+2025-12-15 05:22:46,637 - WARNING - Topic click_stream is not available during auto-create initialization
+2025-12-15 05:22:47,479 - INFO - Producer: Sent 11 messages in the last second to click_stream.
+2025-12-15 05:22:48,480 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:22:49,525 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:22:50,573 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:22:51,660 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:22:52,665 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:22:53,688 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:22:54,743 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:22:55,745 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:22:56,746 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:22:57,801 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:22:58,868 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:22:59,891 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:00,904 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:01,950 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:03,025 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:04,109 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:05,121 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:06,127 - INFO - Producer: Sent 11 messages in the last second to click_stream.
+2025-12-15 05:23:07,221 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:08,304 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:09,386 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:10,463 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:11,481 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:23:12,493 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:13,539 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:14,622 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:15,710 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:16,797 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:17,827 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:18,848 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:19,876 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:20,902 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:21,964 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:23,039 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:24,075 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:25,087 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:26,156 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:27,241 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:28,303 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:29,371 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:30,381 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:31,397 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:32,448 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:33,513 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:34,530 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:35,542 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:23:36,572 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:37,654 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:38,730 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:39,735 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:40,738 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:41,761 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:42,822 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:43,857 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:44,870 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:45,902 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:46,978 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:48,033 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:49,069 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:50,146 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:51,211 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:52,257 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:53,285 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:54,307 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:55,375 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:23:56,417 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:57,456 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:23:58,502 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:23:59,572 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:00,628 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:01,654 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:24:02,696 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:03,719 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:04,802 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:05,825 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:06,829 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:07,883 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:08,895 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:09,915 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:24:10,959 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:12,035 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:13,047 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:14,090 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:15,147 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:16,222 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:17,296 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:18,315 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:19,342 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:20,351 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:21,426 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:22,435 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:23,455 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:24,464 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:25,523 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:26,561 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:27,563 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:28,591 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:29,614 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:30,624 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:31,700 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:32,702 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:33,720 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:34,812 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:35,820 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:24:36,883 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:37,971 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:39,000 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:40,022 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:41,051 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:42,102 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:43,155 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:44,168 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:45,169 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:46,177 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:47,210 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:48,214 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:49,260 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:50,316 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:24:51,320 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:52,409 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:53,458 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:54,505 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:55,548 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:56,609 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:57,623 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:24:58,649 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:24:59,740 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:00,819 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:01,873 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:25:02,912 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:03,956 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:05,020 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:06,077 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:07,117 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:25:08,173 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:09,192 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:10,214 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:11,273 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:12,277 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:13,314 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:14,371 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:15,426 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:16,430 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:17,452 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:18,506 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:19,544 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:25:20,557 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:21,636 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:22,641 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:23,654 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:24,671 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:25,716 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:26,767 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:25:27,822 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:28,826 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:29,859 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:30,938 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:31,990 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:33,019 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:34,088 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:35,136 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:36,159 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:37,164 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:25:38,181 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:39,206 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:40,274 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:41,299 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:42,379 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:43,392 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:44,432 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:45,466 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:46,522 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:47,575 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:48,627 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:49,664 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:50,680 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:51,712 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:52,753 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:53,827 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:54,833 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:55,859 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:56,913 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:25:57,944 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:25:58,976 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:26:00,029 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:01,105 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:02,160 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:03,170 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:04,208 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:26:05,246 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:26:06,331 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:07,387 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:08,419 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:09,432 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:10,506 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:11,581 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:12,624 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:13,645 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:14,693 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:15,725 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:16,780 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:17,808 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:18,816 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:26:19,845 - INFO - Producer: Sent 12 messages in the last second to click_stream.
+2025-12-15 05:26:20,864 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:21,902 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:22,982 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:24,080 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:25,097 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:26,126 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:27,126 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:28,184 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:29,196 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:30,216 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:31,236 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:32,273 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:33,305 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:34,366 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:35,421 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:36,471 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:37,483 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:38,490 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:39,540 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:40,553 - INFO - Producer: Sent 13 messages in the last second to click_stream.
+2025-12-15 05:26:41,566 - INFO - Producer: Sent 15 messages in the last second to click_stream.
+2025-12-15 05:26:42,627 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:43,655 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:44,683 - INFO - Producer: Sent 14 messages in the last second to click_stream.
+2025-12-15 05:26:45,737 - INFO - Producer: Sent 14 messages in the last second to click_stream.
